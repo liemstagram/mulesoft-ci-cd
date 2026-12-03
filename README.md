@@ -1,8 +1,8 @@
 # MuleSoft CI/CD — CloudHub 2.0 Deployment
 
-[![DEV Deploy](https://github.com/Mulejoy/mulesoft-ci-cd/actions/workflows/dev-deploy.yml/badge.svg)](https://github.com/Mulejoy/mulesoft-ci-cd/actions/workflows/dev-deploy.yml)
-[![TEST Deploy](https://github.com/Mulejoy/mulesoft-ci-cd/actions/workflows/test-deploy.yml/badge.svg)](https://github.com/Mulejoy/mulesoft-ci-cd/actions/workflows/test-deploy.yml)
-[![PROD Deploy](https://github.com/Mulejoy/mulesoft-ci-cd/actions/workflows/prod-deploy.yml/badge.svg)](https://github.com/Mulejoy/mulesoft-ci-cd/actions/workflows/prod-deploy.yml)
+[![DEV Deploy](https://github.com/liemstagram/mulesoft-ci-cd/actions/workflows/dev-deploy.yml/badge.svg)](https://github.com/liemstagram/mulesoft-ci-cd/actions/workflows/dev-deploy.yml)
+[![TEST Deploy](https://github.com/liemstagram/mulesoft-ci-cd/actions/workflows/test-deploy.yml/badge.svg)](https://github.com/liemstagram/mulesoft-ci-cd/actions/workflows/test-deploy.yml)
+[![PROD Deploy](https://github.com/liemstagram/mulesoft-ci-cd/actions/workflows/prod-deploy.yml/badge.svg)](https://github.com/liemstagram/mulesoft-ci-cd/actions/workflows/prod-deploy.yml)
 
 GitHub Actions CI/CD pipeline for deploying MuleSoft applications to **CloudHub 2.0** via the Mule Maven Plugin. Supports automated deployment to DEV, TEST, and PROD using Connected App authentication.
 
